@@ -9,11 +9,11 @@
 
 stdenvNoCC.mkDerivation rec {
   pname = "codex-desktop";
-  version = "26.1212.21740";
+  version = "26.1212.41730";
 
   src = fetchurl {
     url = "https://persistent.oaistatic.com/codex-app-prod/linux/deb/latest/chatgpt_amd64.deb";
-    hash = "sha256-ePp5Ab63Z5Z5+FVLkMI1cdOhSZKKdr3UfPOWkzDHGZc=";
+    hash = "sha256-QXyMc+0vLkYsmWnX3OsRSRlEWYISq0+wLgW78LmiZjA=";
   };
 
   nativeBuildInputs = [
